@@ -6,7 +6,7 @@ import sqlite3
 
 def inclusive_range(stop: int) -> list[int]:
     """Include both zero and stop."""
-    return list(range(stop + 1))
+    return list(range(stop))
 
 
 def normalize_name(value: str | None) -> str:
